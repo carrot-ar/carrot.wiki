@@ -53,7 +53,13 @@ If this message is sent to the server over the WebSocket connection established,
 # Receiving Messages
 
 # Controller Types
+Controllers take on two forms. EventControllers and StreamControllers. 
 
 ## EventController
+EventControllers handle one time events such as placing an object. When a request is sent to an EventController, a new instance of the controller is instantiated, the request is routed to the correct method, and once the request is finished the controller is dereferenced.
 
 ## StreamController
+StreamControllers handle persistent events such as drawing a line or moving an object in real time. When a request is sent to a StreamController, a new instance of the controller is instantiated similar to the EventController. However, after the request is acted on by the correct method, the controller is maintained in a map from `SessionToken` to `StreamController`. This allows you to call the same route multiple times in a row to the same instance of a controller. Some benefits of this are a performance boost (no need to instantiate a controller, just a simple lookup is required) as well as the ability to set fields in the struct and have them persist between requests. 
+
+Currently, a StreamController will remain open indefinitely. 
+
