@@ -52,6 +52,8 @@ If this message is sent to the server over the WebSocket connection established,
 
 # Receiving Messages
 
+At the moment, all messages are echo'd back to every client. This will change once the `responder` module is complete. 
+
 # Controller Types
 Controllers take on two forms. EventControllers and StreamControllers. 
 
