@@ -42,8 +42,19 @@ In order to send a message to this endpoint, all we need to do is specify the en
 {
 	"session_token": "KjIQhKUPNrvHkUHv1VySBg==",
 	"endpoint": "print_foo_param",
-	"params": {
-		"foo": "bar"
+	"origin": {
+		"longitude": 45.501689,
+		"latitude": -73.567256
+	},
+	"payload": {
+		"offset": {
+			"x": 3.311,
+			"y": 1.312,
+			"z": 4.000
+		},
+		"params": {
+			"foo": "bar"
+		}
 	}
 }
 ```
