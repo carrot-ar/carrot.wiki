@@ -48,9 +48,9 @@ In order to send a message to this endpoint, all we need to do is specify the en
 	},
 	"payload": {
 		"offset": {
-			"x": 3.311,
-			"y": 1.312,
-			"z": 4.000
+			"x": 3,
+			"y": 1,
+			"z": 4
 		},
 		"params": {
 			"foo": "bar"
